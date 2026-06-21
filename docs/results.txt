@@ -1,0 +1,8 @@
+Test set size: 240
+Median train budget: 807
+Max budget: 8192
+
+policy              total_tokens    coverage      avg_over
+baseline_max           1,966,080       1.000        6218.1
+baseline_median          193,680       0.537         167.8
+router                   744,365       0.975        1146.0
